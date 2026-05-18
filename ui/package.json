@@ -45,7 +45,7 @@
 		"html-to-image": "^1.11.13",
 		"ipaddr.js": "^2.2.0",
 		"jquery": "^3.7.1",
-		"postcss": "^8.5.6",
+		"postcss": "^8.5.14",
 		"svelte-forms": "^2.3.1",
 		"svelte-prism": "^1.1.6",
 		"svelte-table": "^0.6.5",
